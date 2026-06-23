@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "problem-to-mvp",
+  "version": "0.1.0",
+  "description": "Problem-to-MVP-to-Market — a full product de-risking pipeline as a Claude Code plugin. 19 chained skills from problem framing to growth, orchestrated by /p2m-flow.",
+  "owner": {
+    "name": "Andrew Tomin",
+    "url": "https://github.com/euroconic"
+  },
+  "plugins": [
+    {
+      "name": "p2m",
+      "description": "14-stage Problem-to-MVP-to-Market pipeline: discover → problem-frame → research → segments → jobs (AJTBD) → stakeholders → interviews → analysis → PRD → critic → UX → pricing → GTM → messaging → growth. Run the whole loop with /p2m-flow, scaffold a project with /p2m-init, or invoke any stage on its own. Includes a Kaizen learning loop. Skills are in Russian.",
+      "source": "./p2m",
+      "category": "product-management"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "p2m",
+  "version": "0.1.0",
+  "description": "Problem-to-MVP-to-Market: a 14-stage de-risking pipeline for taking a product idea from raw problem (or opportunity discovery) to PRD, clickable prototype, pricing, GTM, messaging and growth. Orchestrated by /p2m-flow with a built-in Kaizen learning loop. Russian-language skills.",
+  "author": {
+    "name": "Andrew Tomin",
+    "url": "https://github.com/euroconic"
+  },
+  "homepage": "https://github.com/euroconic/problem-to-mvp",
+  "repository": "https://github.com/euroconic/problem-to-mvp",
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "discovery",
+    "prd",
+    "jtbd",
+    "ajtbd",
+    "go-to-market",
+    "mvp",
+    "pipeline",
+    "kaizen"
+  ]
+}
